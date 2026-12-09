@@ -1,0 +1,10 @@
+# Keep confidential originals and secrets out of version control
+*.pcap
+*.pcapng
+.env
+*.key
+*.pem
+secrets/
+private-evidence/
+__pycache__/
+.DS_Store
